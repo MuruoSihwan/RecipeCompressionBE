@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:lightning_rod_waxed_copper"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "lightning_rod",
+    "pattern": [
+      "X",
+      "X",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:waxed_copper"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:waxed_copper"
+      }
+    ],
+    "result": {
+      "item": "minecraft:lightning_rod",
+      "count": 9
+    }
+  }
+}

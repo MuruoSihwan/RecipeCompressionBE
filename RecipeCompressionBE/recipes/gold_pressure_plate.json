@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:gold_pressure_plate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "light_weighted_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:gold_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:gold_block"
+      }
+    ],
+    "result": {
+      "item": "minecraft:light_weighted_pressure_plate",
+      "count": 9
+    }
+  }
+}

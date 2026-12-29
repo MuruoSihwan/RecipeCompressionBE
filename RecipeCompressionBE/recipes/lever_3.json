@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:lever_3"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "lever",
+    "pattern": [
+      "BAB",
+      "BBB",
+      "BBB"
+    ],
+    "key": {
+      "A": {
+        "tag": "minecraft:logs"
+      },
+      "B": {
+        "item": "minecraft:cobblestone"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:logs"
+      },
+      {
+        "item": "minecraft:cobblestone"
+      }
+    ],
+    "result": {
+      "item": "minecraft:lever",
+      "count": 8
+    }
+  }
+}

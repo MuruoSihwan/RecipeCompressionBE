@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:door_warped_stems"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "warped_door",
+    "pattern": [
+      "XX",
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:warped_stems"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:warped_stems"
+      }
+    ],
+    "result": {
+      "item": "minecraft:warped_door",
+      "count": 12
+    }
+  }
+}

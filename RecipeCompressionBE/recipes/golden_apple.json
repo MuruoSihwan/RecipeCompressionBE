@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:golden_apple"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "golden_apple",
+    "pattern": [
+      "X Y"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:apple"
+      },
+      "Y": {
+        "item": "minecraft:gold_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:apple"
+      },
+      {
+        "item": "minecraft:gold_block"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:golden_apple"
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "count": 1
+      }
+    ]
+  }
+}

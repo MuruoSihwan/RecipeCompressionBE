@@ -1,0 +1,54 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:piston_stripped_bamboo_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "piston",
+    "pattern": [
+      "A A",
+      "CDC",
+      "CEC"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:stripped_bamboo_block"
+      },
+      "C": {
+        "item": "minecraft:cobblestone"
+      },
+      "D": {
+        "item": "minecraft:iron_ingot"
+      },
+      "E": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_bamboo_block"
+      },
+      {
+        "item": "minecraft:cobblestone"
+      },
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:redstone"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:piston"
+      },
+      {
+        "item": "minecraft:bamboo_planks",
+        "count": 1
+      }
+    ]
+  }
+}

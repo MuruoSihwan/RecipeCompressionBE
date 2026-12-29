@@ -1,0 +1,44 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "recipe_compress:fire_charge"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "fire_charge",
+    "ingredients": [
+      {
+        "item": "minecraft:gunpowder"
+      },
+      {
+        "item": "minecraft:gunpowder"
+      },
+      {
+        "tag": "minecraft:coals"
+      },
+      {
+        "tag": "minecraft:coals"
+      },
+      {
+        "item": "minecraft:blaze_rod"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:gunpowder"
+      },
+      {
+        "tag": "minecraft:coals"
+      },
+      {
+        "item": "minecraft:blaze_rod"
+      }
+    ],
+    "result": {
+      "item": "minecraft:fire_charge",
+      "count": 6
+    }
+  }
+}

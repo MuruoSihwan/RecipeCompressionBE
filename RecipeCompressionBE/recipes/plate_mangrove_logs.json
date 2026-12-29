@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:plate_mangrove_logs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "mangrove_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:mangrove_logs"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:mangrove_logs"
+      }
+    ],
+    "result": {
+      "item": "minecraft:mangrove_pressure_plate",
+      "count": 4
+    }
+  }
+}

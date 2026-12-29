@@ -1,0 +1,42 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:grindstone_1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "grindstone",
+    "pattern": [
+      "ABA",
+      "A A",
+      "C C"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:bamboo"
+      },
+      "B": {
+        "item": "minecraft:normal_stone_slab"
+      },
+      "C": {
+        "tag": "minecraft:planks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:bamboo"
+      },
+      {
+        "item": "minecraft:normal_stone_slab"
+      },
+      {
+        "tag": "minecraft:planks"
+      }
+    ],
+    "result": {
+      "item": "minecraft:grindstone"
+    }
+  }
+}

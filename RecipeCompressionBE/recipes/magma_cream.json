@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "recipe_compress:magma_cream"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "magma_cream",
+    "ingredients": [
+      {
+        "item": "minecraft:blaze_rod"
+      },
+      {
+        "item": "minecraft:slime_ball"
+      },
+      {
+        "item": "minecraft:slime_ball"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:blaze_rod"
+      },
+      {
+        "item": "minecraft:slime_ball"
+      }
+    ],
+    "result": {
+      "item": "minecraft:magma_cream",
+      "count": 2
+    }
+  }
+}

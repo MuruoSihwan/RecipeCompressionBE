@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "recipe_compress:magenta_dye_pink_blue_dye"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "magenta_dye",
+    "ingredients": [
+      {
+        "item": "minecraft:pink_dye"
+      },
+      {
+        "item": "minecraft:pink_dye"
+      },
+      {
+        "item": "minecraft:red_dye"
+      },
+      {
+        "item": "minecraft:blue_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:pink_dye"
+      },
+      {
+        "item": "minecraft:red_dye"
+      },
+      {
+        "item": "minecraft:blue_dye"
+      }
+    ],
+    "result": {
+      "item": "minecraft:magenta_dye",
+      "count": 4
+    }
+  }
+}

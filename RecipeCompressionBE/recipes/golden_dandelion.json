@@ -1,0 +1,40 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:golden_dandelion"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "golden_dandelion",
+    "pattern": [
+      "X Y"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:dandelion"
+      },
+      "Y": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dandelion"
+      },
+      {
+        "item": "minecraft:gold_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:golden_dandelion"
+      },
+      {
+        "item": "minecraft:gold_nugget",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "recipe_compress:light_gray_dye_wbb"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "light_gray_dye",
+    "ingredients": [
+      {
+        "item": "minecraft:white_dye"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      },
+      {
+        "item": "minecraft:black_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:white_dye"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      },
+      {
+        "item": "minecraft:black_dye"
+      }
+    ],
+    "result": {
+      "item": "minecraft:light_gray_dye",
+      "count": 4
+    }
+  }
+}

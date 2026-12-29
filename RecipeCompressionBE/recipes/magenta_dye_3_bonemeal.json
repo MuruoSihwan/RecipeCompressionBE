@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "recipe_compress:magenta_dye_3_bonemeal"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "magenta_dye",
+    "ingredients": [
+      {
+        "item": "minecraft:purple_dye"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      },
+      {
+        "item": "minecraft:red_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:purple_dye"
+      },
+      {
+        "item": "minecraft:bone_meal"
+      },
+      {
+        "item": "minecraft:red_dye"
+      }
+    ],
+    "result": {
+      "item": "minecraft:magenta_dye",
+      "count": 3
+    }
+  }
+}

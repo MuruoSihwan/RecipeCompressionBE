@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:plate_crimson_stems"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "crimson_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:crimson_stems"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:crimson_stems"
+      }
+    ],
+    "result": {
+      "item": "minecraft:crimson_pressure_plate",
+      "count": 4
+    }
+  }
+}

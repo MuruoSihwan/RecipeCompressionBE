@@ -1,0 +1,43 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:name_tag_copper_cane"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "name_tag",
+    "pattern": [
+      "  I",
+      "SSS",
+      "SSS"
+    ],
+    "key": {
+      "S": {
+        "item": "minecraft:reeds"
+      },
+      "I": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:copper_ingot"
+      },
+      {
+        "item": "minecraft:reeds"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:name_tag",
+        "count": 6
+      },
+      {
+        "item": "minecraft:copper_nugget",
+        "count": 3
+      }
+    ]
+  }
+}

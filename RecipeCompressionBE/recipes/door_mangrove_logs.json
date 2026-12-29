@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:door_mangrove_logs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "mangrove_door",
+    "pattern": [
+      "XX",
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:mangrove_logs"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:mangrove_logs"
+      }
+    ],
+    "result": {
+      "item": "minecraft:mangrove_door",
+      "count": 12
+    }
+  }
+}

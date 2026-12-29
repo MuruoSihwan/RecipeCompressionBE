@@ -1,0 +1,48 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:lantern_4_stick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "lantern",
+    "pattern": [
+      "ACA",
+      "ABA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:iron_ingot"
+      },
+      "B": {
+        "item": "minecraft:stick"
+      },
+      "C": {
+        "tag": "minecraft:coals"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "tag": "minecraft:coals"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:lantern",
+        "count": 4
+      },
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 4
+      }
+    ]
+  }
+}

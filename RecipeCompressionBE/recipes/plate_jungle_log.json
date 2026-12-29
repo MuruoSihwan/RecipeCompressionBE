@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:plate_jungle_log"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "jungle_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:jungle_log"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:jungle_log"
+      }
+    ],
+    "result": {
+      "item": "minecraft:jungle_pressure_plate",
+      "count": 4
+    }
+  }
+}

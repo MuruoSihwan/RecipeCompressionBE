@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:hopper_minecart"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "hopper_minecart",
+    "pattern": [
+      "XZX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:iron_ingot"
+      },
+      "Z": {
+        "item": "minecraft:hopper"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:hopper"
+      }
+    ],
+    "result": {
+      "item": "minecraft:hopper_minecart"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "recipe_compress:magenta_dye_from_red_lightblue"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "magenta_dye",
+    "ingredients": [
+      {
+        "item": "minecraft:red_dye"
+      },
+      {
+        "item": "minecraft:light_blue_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:red_dye"
+      },
+      {
+        "item": "minecraft:light_blue_dye"
+      }
+    ],
+    "result": {
+      "item": "minecraft:magenta_dye",
+      "count": 2
+    }
+  }
+}
