@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:bamboo_plate_bamboo_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "bamboo_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:bamboo_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:bamboo_block"
+      }
+    ],
+    "result": {
+      "item": "minecraft:bamboo_pressure_plate",
+      "count": 2
+    }
+  }
+}

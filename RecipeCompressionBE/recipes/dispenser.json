@@ -1,0 +1,42 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:dispenser"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "dispenser",
+    "pattern": [
+      " HI",
+      "HDI",
+      " HI"
+    ],
+    "key": {
+      "H": {
+        "item": "minecraft:stick"
+      },
+      "I": {
+        "item": "minecraft:string"
+      },
+      "D": {
+        "item": "minecraft:dropper"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dropper"
+      },
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "item": "minecraft:dispenser"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:copper_chest_copper_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "copper_chest",
+    "pattern": [
+      "XXX",
+      "XCX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:planks"
+      },
+      "C": {
+        "item": "minecraft:copper_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:copper_block"
+      },
+      {
+        "tag": "minecraft:planks"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:copper_chest"
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:boat_mangrove_logs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "mangrove_boat",
+    "pattern": [
+      "X X",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:mangrove_logs"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:mangrove_logs"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:mangrove_boat"
+      },
+      {
+        "item": "minecraft:mangrove_boat"
+      },
+      {
+        "item": "minecraft:mangrove_boat"
+      },
+      {
+        "item": "minecraft:mangrove_boat"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:chest_boat_poplar"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "poplar_chest_boat",
+    "pattern": [
+      "XZX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:poplar_planks"
+      },
+      "Z": {
+        "item": "minecraft:chest"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:poplar_planks"
+      },
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "minecraft:poplar_chest_boat"
+    }
+  }
+}

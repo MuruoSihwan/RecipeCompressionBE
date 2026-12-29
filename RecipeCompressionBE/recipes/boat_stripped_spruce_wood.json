@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:boat_stripped_spruce_wood"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "spruce_boat",
+    "pattern": [
+      "X X",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:stripped_spruce_wood"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_spruce_wood"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:spruce_boat"
+      },
+      {
+        "item": "minecraft:spruce_boat"
+      },
+      {
+        "item": "minecraft:spruce_boat"
+      },
+      {
+        "item": "minecraft:spruce_boat"
+      }
+    ]
+  }
+}

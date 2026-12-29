@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:chest_boat_acacia"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "acacia_chest_boat",
+    "pattern": [
+      "XZX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:acacia_planks"
+      },
+      "Z": {
+        "item": "minecraft:chest"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:acacia_planks"
+      },
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "minecraft:acacia_chest_boat"
+    }
+  }
+}

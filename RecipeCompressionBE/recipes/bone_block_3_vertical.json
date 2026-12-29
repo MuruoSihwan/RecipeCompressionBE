@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:bone_block_3_vertical"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "bone_block",
+    "pattern": [
+      "A",
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:bone"
+      }
+    },
+    "unlock": {
+      "context": "None"
+    },
+    "result": {
+      "item": "minecraft:bone_block"
+    }
+  }
+}

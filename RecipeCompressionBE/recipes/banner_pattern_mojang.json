@@ -1,0 +1,42 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:banner_pattern_mojang"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "banner_pattern",
+    "pattern": [
+      "ABA",
+      "ACA",
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:gold_block"
+      },
+      "B": {
+        "item": "minecraft:golden_apple"
+      },
+      "C": {
+        "item": "minecraft:paper"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:gold_block"
+      },
+      {
+        "item": "minecraft:golden_apple"
+      },
+      {
+        "item": "minecraft:paper"
+      }
+    ],
+    "result": {
+      "item": "minecraft:mojang_banner_pattern"
+    }
+  }
+}

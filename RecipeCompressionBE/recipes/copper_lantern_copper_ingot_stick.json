@@ -1,0 +1,48 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:copper_lantern_copper_ingot_stick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "copper_lantern",
+    "pattern": [
+      "XYX",
+      "XZX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:copper_ingot"
+      },
+      "Y": {
+        "tag": "minecraft:coals"
+      },
+      "Z": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:copper_ingot"
+      },
+      {
+        "tag": "minecraft:coals"
+      },
+      {
+        "item": "minecraft:stick"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:copper_lantern",
+        "count": 4
+      },
+      {
+        "item": "minecraft:copper_nugget",
+        "count": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:copper_door_waxed_copper"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "copper_door",
+    "pattern": [
+      "XX",
+      "XX",
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:waxed_copper"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:waxed_copper"
+      }
+    ],
+    "result": {
+      "item": "minecraft:copper_door",
+      "count": 27
+    }
+  }
+}

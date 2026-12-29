@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:copper_torch"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "copper_torch",
+    "pattern": [
+      "X ",
+      "Z ",
+      "YY"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:copper_nugget"
+      },
+      "Z": {
+        "tag": "minecraft:coals"
+      },
+      "Y": {
+        "item": "minecraft:bamboo"
+      }
+    },
+    "unlock": {
+      "context": "None"
+    },
+    "result": {
+      "item": "minecraft:copper_torch",
+      "count": 4
+    }
+  }
+}

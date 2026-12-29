@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:chest_boat_pale_oak_log"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "pale_oak_chest_boat",
+    "pattern": [
+      " X ",
+      "YXY",
+      "YYY"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:logs"
+      },
+      "Y": {
+        "item": "minecraft:pale_oak_planks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:pale_oak_planks"
+      }
+    ],
+    "result": {
+      "item": "minecraft:pale_oak_chest_boat"
+    }
+  }
+}

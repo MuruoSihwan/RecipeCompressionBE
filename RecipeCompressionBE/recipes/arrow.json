@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:arrow"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "arrow",
+    "pattern": [
+      "A ",
+      "BB",
+      "C "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:flint"
+      },
+      "B": {
+        "item": "minecraft:bamboo"
+      },
+      "C": {
+        "item": "minecraft:feather"
+      }
+    },
+    "unlock": {
+      "context": "None"
+    },
+    "result": {
+      "item": "minecraft:arrow",
+      "count": 4
+    }
+  }
+}

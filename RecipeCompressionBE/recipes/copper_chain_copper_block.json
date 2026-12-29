@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:copper_chain_copper_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "copper_chain",
+    "pattern": [
+      "I",
+      "B",
+      "I"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:copper_ingot"
+      },
+      "B": {
+        "item": "minecraft:copper_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:copper_block"
+      },
+      {
+        "item": "minecraft:copper_ingot"
+      }
+    ],
+    "result": {
+      "item": "minecraft:copper_chain",
+      "count": 9
+    }
+  }
+}

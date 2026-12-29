@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:chest_boat_spruce_log"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "spruce_chest_boat",
+    "pattern": [
+      " X ",
+      "YXY",
+      "YYY"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:logs"
+      },
+      "Y": {
+        "item": "minecraft:spruce_planks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:spruce_planks"
+      }
+    ],
+    "result": {
+      "item": "minecraft:spruce_chest_boat"
+    }
+  }
+}

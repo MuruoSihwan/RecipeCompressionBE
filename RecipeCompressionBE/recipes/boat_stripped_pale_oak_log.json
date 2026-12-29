@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:boat_stripped_pale_oak_log"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "pale_oak_boat",
+    "pattern": [
+      "X X",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:stripped_pale_oak_log"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_pale_oak_log"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:pale_oak_boat"
+      },
+      {
+        "item": "minecraft:pale_oak_boat"
+      },
+      {
+        "item": "minecraft:pale_oak_boat"
+      },
+      {
+        "item": "minecraft:pale_oak_boat"
+      }
+    ]
+  }
+}
