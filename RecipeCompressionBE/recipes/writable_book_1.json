@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:writable_book_1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "writable_book",
+    "pattern": [
+      "LMF",
+      "PPP"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "M": {
+        "item": "minecraft:ink_sac"
+      },
+      "F": {
+        "item": "minecraft:feather"
+      },
+      "P": {
+        "item": "minecraft:reeds"
+      }
+    },
+    "unlock": {
+      "context": "None"
+    },
+    "result": {
+      "item": "minecraft:writable_book"
+    }
+  }
+}

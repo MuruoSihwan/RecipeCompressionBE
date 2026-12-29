@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:trapdoor_stripped_jungle_wood"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "jungle_trapdoor",
+    "pattern": [
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:stripped_jungle_wood"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_jungle_wood"
+      }
+    ],
+    "result": {
+      "item": "minecraft:jungle_trapdoor",
+      "count": 8
+    }
+  }
+}

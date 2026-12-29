@@ -1,0 +1,43 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:redstone_torch_block_bamboo_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "redstone_torch",
+    "pattern": [
+      "X",
+      "Y",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:redstone_block"
+      },
+      "Y": {
+        "item": "minecraft:bamboo_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:redstone_block"
+      },
+      {
+        "item": "minecraft:bamboo_block"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:redstone_torch",
+        "count": 8
+      },
+      {
+        "item": "minecraft:redstone",
+        "count": 1
+      }
+    ]
+  }
+}

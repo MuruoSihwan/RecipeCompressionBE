@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:soul_lantern"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "soul_lantern",
+    "pattern": [
+      "X Y"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:soul_torch"
+      },
+      "Y": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:soul_torch"
+      },
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:soul_lantern"
+      },
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:plate_poplar_log"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "poplar_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:poplar_log"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:poplar_log"
+      }
+    ],
+    "result": {
+      "item": "minecraft:poplar_pressure_plate",
+      "count": 4
+    }
+  }
+}

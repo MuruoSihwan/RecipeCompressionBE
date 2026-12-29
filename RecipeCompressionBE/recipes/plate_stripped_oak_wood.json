@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:plate_stripped_oak_wood"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "wooden_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:stripped_oak_wood"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_oak_wood"
+      }
+    ],
+    "result": {
+      "item": "minecraft:wooden_pressure_plate",
+      "count": 4
+    }
+  }
+}

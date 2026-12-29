@@ -1,0 +1,46 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:waxed_copper_lantern"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "waxed_copper_lantern",
+    "pattern": [
+      "XZY"
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:copper_torch"
+      },
+      "Z": {
+        "item": "minecraft:honeycomb"
+      },
+      "Y": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:copper_torch"
+      },
+      {
+        "item": "minecraft:copper_ingot"
+      },
+      {
+        "item": "minecraft:honeycomb"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:waxed_copper_lantern"
+      },
+      {
+        "item": "minecraft:copper_nugget",
+        "count": 1
+      }
+    ]
+  }
+}

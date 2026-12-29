@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:plate_warped_stems"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "warped_pressure_plate",
+    "pattern": [
+      "XX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:warped_stems"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:warped_stems"
+      }
+    ],
+    "result": {
+      "item": "minecraft:warped_pressure_plate",
+      "count": 4
+    }
+  }
+}

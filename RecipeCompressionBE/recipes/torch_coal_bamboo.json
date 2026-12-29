@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:torch_coal_bamboo"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "torch",
+    "pattern": [
+      "X",
+      "Y",
+      "Y"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:coals"
+      },
+      "Y": {
+        "item": "minecraft:bamboo"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:coals"
+      },
+      {
+        "item": "minecraft:bamboo"
+      }
+    ],
+    "result": {
+      "item": "minecraft:torch",
+      "count": 4
+    }
+  }
+}

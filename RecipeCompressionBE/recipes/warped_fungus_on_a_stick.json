@@ -1,0 +1,42 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:warped_fungus_on_a_stick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "warped_fungus_on_a_stick",
+    "pattern": [
+      "  F",
+      " FS",
+      "FCS"
+    ],
+    "key": {
+      "F": {
+        "item": "minecraft:stick"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "C": {
+        "item": "minecraft:warped_fungus"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:warped_fungus"
+      },
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "item": "minecraft:string"
+      }
+    ],
+    "result": {
+      "item": "minecraft:warped_fungus_on_a_stick"
+    }
+  }
+}

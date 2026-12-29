@@ -1,0 +1,43 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:smithing_table_stripped_bamboo_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "smithing_table",
+    "pattern": [
+      "ABA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:stripped_bamboo_block"
+      },
+      "B": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:stripped_bamboo_block"
+      },
+      {
+        "item": "minecraft:iron_block"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:smithing_table",
+        "count": 4
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  }
+}

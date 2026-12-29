@@ -1,0 +1,55 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:soul_lantern_4"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "soul_lantern",
+    "pattern": [
+      "ACA",
+      "ABA",
+      " D "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:iron_ingot"
+      },
+      "B": {
+        "item": "minecraft:stick"
+      },
+      "C": {
+        "tag": "minecraft:coals"
+      },
+      "D": {
+        "tag": "minecraft:soul_fire_base_blocks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "tag": "minecraft:coals"
+      },
+      {
+        "tag": "minecraft:soul_fire_base_blocks"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:soul_lantern",
+        "count": 4
+      },
+      {
+        "item": "minecraft:iron_nugget",
+        "count": 4
+      }
+    ]
+  }
+}

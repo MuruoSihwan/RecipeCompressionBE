@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:trapdoor_warped_stems"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "warped_trapdoor",
+    "pattern": [
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:warped_stems"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:warped_stems"
+      }
+    ],
+    "result": {
+      "item": "minecraft:warped_trapdoor",
+      "count": 8
+    }
+  }
+}

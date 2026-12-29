@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:trapdoor_crimson_stems"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "crimson_trapdoor",
+    "pattern": [
+      "XXX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:crimson_stems"
+      }
+    },
+    "unlock": [
+      {
+        "tag": "minecraft:crimson_stems"
+      }
+    ],
+    "result": {
+      "item": "minecraft:crimson_trapdoor",
+      "count": 8
+    }
+  }
+}

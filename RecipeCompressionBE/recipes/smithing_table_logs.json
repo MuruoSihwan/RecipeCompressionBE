@@ -1,0 +1,43 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:smithing_table_logs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "smithing_table",
+    "pattern": [
+      "A ",
+      "BB",
+      "BB"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:iron_block"
+      },
+      "B": {
+        "tag": "minecraft:logs"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_block"
+      },
+      {
+        "tag": "minecraft:logs"
+      }
+    ],
+    "result": [
+      {
+        "item": "minecraft:smithing_table",
+        "count": 4
+      },
+      {
+        "item": "minecraft:iron_ingot",
+        "count": 1
+      }
+    ]
+  }
+}

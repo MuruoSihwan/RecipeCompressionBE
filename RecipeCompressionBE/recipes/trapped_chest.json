@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "recipe_compress:trapped_chest"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "group": "trapped_chest",
+    "pattern": [
+      "XXX",
+      "XTX",
+      "XXX"
+    ],
+    "key": {
+      "X": {
+        "tag": "minecraft:planks"
+      },
+      "T": {
+        "item": "minecraft:tripwire_hook"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:tripwire_hook"
+      },
+      {
+        "tag": "minecraft:planks"
+      }
+    ],
+    "result": {
+      "item": "minecraft:trapped_chest"
+    }
+  }
+}
